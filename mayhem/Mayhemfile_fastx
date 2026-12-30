@@ -1,0 +1,9 @@
+project: savantenvs/pyfastx
+target: fuzz_fastx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_fastx/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_fastx
+    libfuzzer: true
+    timeout: 10
